@@ -1,0 +1,617 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');s
+
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box; 
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh; 
+  scroll-behavior: smooth; 
+  text-rendering: optimizeSpeed;
+  line-height: 1.5; 
+  background: #0B0C10;
+}
+
+.container {
+  max-width: 1400px;     
+  width: 100%;           
+  margin: 0 auto;        
+  padding: 0 15px; 
+}
+
+ul, ol {
+  list-style: none;
+}
+
+
+a {
+  text-decoration: none;
+  color: inherit; 
+}
+
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+
+.header{
+    position: fixed; 
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000; 
+
+    background: rgba(11, 12, 16, 0.75); 
+    backdrop-filter: blur(15px); 
+    -webkit-backdrop-filter: blur(15px); 
+    border-bottom: 1px solid rgba(255, 255, 255, 0.03); 
+
+    padding: 15px 50px; 
+    box-sizing: border-box;
+}
+.header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+ 
+.header_logo {
+    width: 80px;
+    height: 50px;
+    display: flex; 
+    align-items: center;
+}
+.header_logo_img {
+    object-fit: contain;
+}
+.header_navigation {
+    display: flex;
+    gap: 30px;
+}
+.header_link {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    color: #F5F5F7;
+    transition: all 0.3s ease;
+
+}
+.header_link:hover {
+    color: #FF4A4A; 
+    text-shadow: 0 0 12px rgba(255, 74, 74, 0.6); 
+    transform: translateY(-2px); 
+}
+.header_btn {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    background: #FF4A4A; 
+    padding: 12px 24px; 
+    border-radius: 8px;
+    cursor: pointer;
+    border: none;
+    color: #F5F5F7;
+    box-shadow: 0 4px 15px rgba(255, 74, 74, 0.25);
+    transition: all 0.3s ease;
+
+}
+.header_btn:hover {
+    background: #E53939; 
+    transform: translateY(-2px); 
+    box-shadow: 0 6px 20px rgba(255, 74, 74, 0.4); 
+}
+.hero {
+    padding-top: 125px;
+}
+.hero .container {
+    display: flex;
+    align-items: center;
+}
+.hero_content {
+    max-width: 650px;
+    flex: 1;
+}
+.hero_title {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 46px;
+    line-height: 1.25;
+    color: #F5F5F7;
+}
+.dynamic-text {
+    color: #FF4A4A;
+    text-shadow: 0 0 15px rgba(255, 74, 74, 0.3); /* Легкий неоновый отсвет */
+}
+.cursor {
+    color: #FF4A4A;
+    animation: blink 0.7s infinite;
+}
+@keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+.hero_descr {
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #86868B; /* Приглушенный серый */
+    margin-bottom: 40px;
+}
+.hero_btn-main {
+}
+.hero_visual {
+    flex: 1;
+    display: flex;
+    justify-content: flex-end;
+
+
+}
+.hero_laptop {
+    width: 100%;
+    max-width: 600px; /* Оптимальный размер для баланса с текстом */
+    height: auto;
+    display: block;
+    mix-blend-mode: lighten;
+    animation: neonGlow 4s infinite ease-in-out;
+    filter: brightness(0.75) contrast(1.1);
+    opacity: 0.85;   
+}
+.case {
+    padding: 80px 0;
+}
+.container {
+}
+.case_title {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 46px;
+    line-height: 1.25;
+    color: #F5F5F7;
+    margin-bottom: 50px;
+}
+.case_wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px; 
+    background: #1C1C1E; 
+    padding: 30px;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.03);
+    transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1), 
+                box-shadow 0.4s ease, 
+                border-color 0.4s ease;
+    margin-bottom: 20px;
+}
+
+
+.case_wrapper:hover {
+    transform: translateY(-6px); 
+    border-color: rgba(255, 74, 74, 0.2); 
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6), 
+                0 0 30px rgba(255, 74, 74, 0.08); 
+}
+.case_video {
+    flex: 1;
+    max-width: 500px;
+    border-radius: 12px;
+    overflow: hidden; 
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1), 
+                box-shadow 0.4s ease;
+}
+
+.case_wrapper:hover .case_video {
+    transform: scale(1.03); 
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.7);
+}
+
+.case_video video {
+    width: 100%;
+    height: auto;
+    display: block;
+    pointer-events: none;
+}
+.case_info {
+    flex: 1;
+    max-width: 700px;
+}
+.case_wrapper_title {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    color: #F5F5F7;
+    margin-bottom: 16px;
+    
+}
+.case_wrapper_desk {
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #86868B;
+    margin-bottom: 24px;
+}
+
+.section-title {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 46px;
+    line-height: 1.25;
+    color: #F5F5F7;
+    margin-bottom: 50px;
+}
+
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 24px;
+    margin-bottom: 40px;
+}
+
+/* Карточка в стиле карточек кейсов */
+.benefit-card {
+    background: #1C1C1E; 
+    padding: 30px;
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.03);
+    transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1), 
+                box-shadow 0.4s ease, 
+                border-color 0.4s ease;
+}
+
+/* Эффект при наведении */
+.benefit-card:hover {
+    transform: translateY(-6px); 
+    border-color: rgba(255, 74, 74, 0.2); 
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6), 
+                0 0 30px rgba(255, 74, 74, 0.08); 
+}
+
+.benefit-icon {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 20px;
+    object-fit: contain; 
+    filter: drop-shadow(0 0 8px rgba(255, 74, 52, 0.6)) 
+            drop-shadow(0 0 20px rgba(255, 74, 52, 0.25));
+            
+    transition: filter 0.3s ease;
+}
+
+.benefit-card:hover .benefit-icon {
+    filter: drop-shadow(0 0 12px rgba(255, 74, 52, 0.8)) 
+            drop-shadow(0 0 30px rgba(255, 74, 52, 0.4));
+}
+
+.benefit-title {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 24px;
+    color: #F5F5F7;
+    margin-bottom: 16px;
+}
+
+.benefit-text {
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #86868B;
+
+}
+
+/* Сноска снизу */
+.benefits-note {
+    font-size: 16px;
+    font-weight: 500;
+    color: #F5F5F7;
+    text-align: left;
+    line-height: 1.5;
+}
+
+/* Адаптив под мобилки */
+@media (max-width: 768px) {
+    .benefits-section {
+        padding: 60px 0;
+    }
+    .section-title {
+        font-size: 28px;
+        margin-bottom: 30px;
+    }
+    .benefits-note {
+    font-size: 14px;
+    color: #F5F5F7;
+    text-align: left;
+}
+}
+.footer_text {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    color: rgba(245, 245, 247, 0.6); /* Чуть приглушенный белый цвет */
+    margin: 0;
+    text-align: center;
+}
+
+/* Адаптив под мобилки */
+@media (max-width: 768px) {
+    .footer .container {
+        padding: 0 20px;
+    }
+    .footer_text {
+        font-size: 13px;
+    }
+}
+
+
+@keyframes neonGlow {
+    0%, 100% {
+        /* Делаем неон очень мягким (всего 0.12 и 0.15 прозрачности) */
+        filter: drop-shadow(0 10px 15px rgba(255, 74, 74, 0.12));
+        transform: translateY(0);
+    }
+    50% {
+        /* На пике неон не бьет в глаза, а создает аккуратный контур */
+        filter: drop-shadow(0 15px 30px rgba(255, 74, 74, 0.3));
+        transform: translateY(-4px); /* Уменьшили подъем, чтобы левитация была плавной */
+    }
+}
+/* Основной блок футера */
+.main-footer {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05); /* Легкая фиксация границы */
+    padding: 50px 0 0 0;
+}
+.fot{
+    padding: 20px 0;
+}
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding-bottom: 40px;
+}
+
+.footer-action {
+    max-width: 500px;
+}
+
+.footer-title {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    font-size: 28px;
+    color: #F5F5F7;
+    margin-bottom: 16px;
+}
+
+.footer-text {
+    font-family: "Inter", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #86868B;
+}
+
+/* Блок ссылок */
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-width: 280px;
+}
+
+
+/* Общие стили для кнопок-мессенджеров */
+.btn-messenger {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "Montserrat", sans-serif;
+    cursor: pointer;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    color: #F5F5F7;
+    box-shadow: 0 4px 15px rgba(255, 74, 74, 0.25);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-messenger:hover {
+    transform: translateY(-2px);
+}
+
+/* Кнопка Телеграма */
+.btn-tg {
+    background-color: #2481cc;
+    box-shadow: 0 0 20px rgba(36, 129, 204, 0.4); /* Фирменный цвет TG */
+}
+
+
+
+/* Кнопка Инсты (сделаем её в твоем фирменном стиле, чтобы не ломать дизайн сайта) */
+.btn-inst {
+    background: transparent;
+    border: 1px solid #ff4a4a; /* Твой фирменный красный */
+    color: #ff4a4a;
+}
+
+.btn-inst:hover {
+    background: #ff4a4a;
+    color: #ffffff;
+    box-shadow: 0 0 20px rgba(255, 74, 52, 0.4);
+}
+
+
+
+/* Адаптив под телефоны */
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 30px;
+    }
+    .footer-links {
+        width: 100%;
+    }
+    .footer-title {
+        font-size: 28px;
+    }
+}
+@media (max-width: 768px) {
+
+    /* ===== HEADER ===== */
+    .header {
+        padding: 12px 20px;
+    }
+
+    
+
+    .header_btn {
+        padding: 10px 16px;
+        font-size: 12px;
+    }
+
+    /* ===== HERO ===== */
+    .hero .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero_title {
+        font-size: 28px;
+    }
+
+    .hero_descr {
+        font-size: 16px;
+    }
+
+    .hero_visual {
+        justify-content: center;
+        margin-top: 20px;
+    }
+
+    .hero_laptop {
+        max-width: 100%;
+    }
+
+    /* ===== CASES ===== */
+    .case_wrapper {
+        flex-direction: column;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .case_title {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    .case_wrapper_title {
+        font-size: 20px;
+    }
+
+    .case_wrapper_desk {
+        font-size: 14px;
+    }
+
+    /* ===== BENEFITS ===== */
+    .benefits-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* ===== FOOTER ===== */
+    .footer-title {
+        font-size: 22px;
+    }
+
+    .footer-text {
+        font-size: 16px;
+    }
+}
+.burger_menu {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 20px;
+    cursor: pointer;
+    z-index: 1001;
+    padding-right: 30px;
+}
+
+.burger_menu span {
+    display: block;
+    width: 100%;
+    height: 3px;
+    background-color: #F5F5F7;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+/* Адаптив для мобильных устройств */
+@media (max-width: 768px) {
+    .header {
+        padding: 15px 20px; /* Уменьшаем отступы шапки по бокам */
+    }
+
+    /* Полностью скрываем кнопку «Связаться» */
+    .header_btn.hid {
+        display: none !important; 
+    }
+
+    /* Показываем иконку бургера */
+    .burger_menu {
+        display: flex;
+    }
+
+    /* Перестраиваем навигацию в выпадающую панель */
+    .header_navigation {
+        position: fixed;
+        top: 0;
+        right: -100%; /* Прячем меню за правый экран */
+        width: 70%;   /* Ширина мобильного меню */
+        height: 100vh;
+        background: #0B0C10; 
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 40px;
+        transition: right 0.4s ease; 
+        box-shadow: -5px 0 25px rgba(0, 0, 0, 0.5);
+    }
+
+    /* Класс, который будет добавляться через JS при клике */
+    .header_navigation.active {
+        right: 0; /* Выдвигаем меню */
+    }
+
+    .header_link {
+        font-size: 22px; /* Увеличиваем размер ссылок для пальцев */
+    }
+
+    /* Анимация превращения бургера в крестик при активации */
+    .burger_menu.active span:nth-child(1) {
+        transform: translateY(8px) rotate(45deg);
+        background-color: #FF4A4A;
+    }
+    .burger_menu.active span:nth-child(2) {
+        opacity: 0; /* Прячем среднюю полоску */
+    }
+    .burger_menu.active span:nth-child(3) {
+        transform: translateY(-9px) rotate(-45deg);
+        background-color: #FF4A4A;
+    }
+}
